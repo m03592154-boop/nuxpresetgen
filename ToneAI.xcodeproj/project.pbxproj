@@ -4,7 +4,7 @@
  classes = {};
  objectVersion = 56;
  objects = {
-  111111111111111111111111 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = 222222222222222222222222; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = 333333333333333333333333; productRefGroup = 444444444444444444444444; projectDirPath = ""; projectRoot = ""; targets = (555555555555555555555555,);};
+  111111111111111111111111 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = 212121212121212121212121; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = 333333333333333333333333; productRefGroup = 444444444444444444444444; projectDirPath = ""; projectRoot = ""; targets = (555555555555555555555555,);};
   333333333333333333333333 = {isa = PBXGroup; children = (666666666666666666666666, 777777777777777777777777, 888888888888888888888888, 999999999999999999999999, AAAAAAAAAAAAAAAAAAAAAAAA, 444444444444444444444444,); sourceTree = "<group>";};
   444444444444444444444444 = {isa = PBXGroup; children = (BBBBBBBBBBBBBBBBBBBBBBBB,); name = Products; sourceTree = "<group>";};
   555555555555555555555555 = {isa = PBXNativeTarget; buildConfigurationList = CCCCCCCCCCCCCCCCCCCCCCCC; buildPhases = (DDDDDDDDDDDDDDDDDDDDDDDD, EEEEEEEEEEEEEEEEEEEEEEEE, FFFFFFFFFFFFFFFFFFFFFFFF,); buildRules = (); dependencies = (); name = ToneAI; productName = ToneAI; productReference = BBBBBBBBBBBBBBBBBBBBBBBB; productType = "com.apple.product-type.application";};
